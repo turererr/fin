@@ -1,0 +1,7 @@
+{
+  "name": "Toy Vision: Kyrgyz Heritage Hunt",
+  "description": "Интерактивная игра для кыргызского тоя, использующая камеру и ИИ для поиска традиционных атрибутов и эмоций среди гостей.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
